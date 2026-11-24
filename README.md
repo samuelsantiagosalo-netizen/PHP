@@ -9,7 +9,7 @@
 ### EN linux 
 2. Levantar el servidor para flatpack:
     ```bash
-    flatpak-spawn --host php -S localhost:8000
+    php -S localhost:8000
 
 ## Para visualizar en el buscador el resultado
 3. Usamos la ruta base:
