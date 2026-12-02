@@ -1,0 +1,18 @@
+<?php session_start(); ?>
+<!DOCTYPE html>
+<html>
+<body>
+    <form method="post">
+        Name: <input type="text" name="name" required>
+        Surname: <input type="text" name="surname" required>
+        <input type="submit" value="Send">
+    </form>
+    <?php
+    if ($_SERVER["REQUEST_METHOD"] == "POST") {
+        $_SESSION['name'] = $_POST['name'];
+        $_SESSION['surname'] = $_POST['surname'];
+        echo "<a href='saludo.php'>Ir a saludo</a>";
+    }
+    ?>
+</body>
+</html>
